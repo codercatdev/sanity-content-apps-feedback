@@ -1,15 +1,15 @@
 import { defineCliConfig } from 'sanity/cli'
 
 export default defineCliConfig({
+  server: {
+    port: 3334,
+  },
   api: {
     projectId: 'plzunycu',
     dataset: 'production'
   },
   deployment: {
-    /**
-     * Enable auto-updates for studios.
-     * Learn more at https://www.sanity.io/docs/cli#auto-updates
-     */
+    appId: 'q1mrvo79dzaqm2oz5a8sisxm',
     autoUpdates: true,
   }
 })
